@@ -4,7 +4,7 @@
 
 Author:
 -------
-- [Axelle (LassaInora) VIANDIER](mailto:picselvaot@gmail.com)
+- [Axelle VIANDIER (Picsel)](mailto:picselvaot@gmail.com)
 
 License:
 --------
@@ -34,9 +34,9 @@ Version:
 
 ## Links
 
-- [Personal GitHub](https://github.com/LassaInora)
-- [GitHub project](https://github.com/LassaInora/Timedate)
-- [Website project](https://lassainora.fr/projets/librairies/Timedate)
+- [Personal GitHub](https://github.com/PicselVaot)
+- [GitHub project](https://github.com/PicselVaot/Timedate)
+- [Website](https://picselvaot.fr)
 - [Pypi project](https://pypi.org/project/advanced-timedate/)
 
 --------
